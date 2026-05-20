@@ -1542,8 +1542,28 @@
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Equipment/EQP_000948.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Equipment/EQP_000949.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Equipment/EQP_000950.png</File>
-    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/TSAccountLink.png</File>
-    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/TSMenu.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Box.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/BoxNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/CharacterNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Characters.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Chat.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/ChatNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Guild.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/GuildNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Home.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/HomeNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Invoke.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/InvokeNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Notification.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Quest.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/QuestNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Smoke.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/ToolsBar.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Trials.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/TrialsNoti.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/TitleScreen/Server.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/TitleScreen/TSAccountLink.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/TitleScreen/TSMenu.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Soul_Bonus/bonus_1_5.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Soul_Bonus/bonus_1_6.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Soul_Bonus/bonus_1.png</File>
@@ -1558,6 +1578,17 @@
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Soul_Bonus/bonus_9.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Soul_Bonus/bonus.png</File>
     <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Audio/Anemone - English version.mp3</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Palatino28.spritefont</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/TitleScreen/Server.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/ToolsBar.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Home.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Characters.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Box.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Quest.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Trials.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Invoke.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Chat.png</File>
+    <File>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Assets/Icon/Screen/Guild.png</File>
   </SourceFiles>
   <DestFiles>
     <File xsi:nil="true" />
@@ -3098,8 +3129,28 @@
     <File>Assets/Equipment/EQP_000948</File>
     <File>Assets/Equipment/EQP_000949</File>
     <File>Assets/Equipment/EQP_000950</File>
-    <File xsi:nil="true" />
-    <File xsi:nil="true" />
+    <File>Assets/Icon/Box</File>
+    <File>Assets/Icon/BoxNoti</File>
+    <File>Assets/Icon/CharacterNoti</File>
+    <File>Assets/Icon/Characters</File>
+    <File>Assets/Icon/Chat</File>
+    <File>Assets/Icon/ChatNoti</File>
+    <File>Assets/Icon/Guild</File>
+    <File>Assets/Icon/GuildNoti</File>
+    <File>Assets/Icon/Home</File>
+    <File>Assets/Icon/HomeNoti</File>
+    <File>Assets/Icon/Invoke</File>
+    <File>Assets/Icon/InvokeNoti</File>
+    <File>Assets/Icon/Notification</File>
+    <File>Assets/Icon/Quest</File>
+    <File>Assets/Icon/QuestNoti</File>
+    <File>Assets/Icon/Smoke</File>
+    <File>Assets/Icon/ToolsBar</File>
+    <File>Assets/Icon/Trials</File>
+    <File>Assets/Icon/TrialsNoti</File>
+    <File>Assets/Icon/Server</File>
+    <File>Assets/Icon/TSAccountLink</File>
+    <File>Assets/Icon/TSMenu</File>
     <File>Assets/Soul_Bonus/bonus_1_5</File>
     <File>Assets/Soul_Bonus/bonus_1_6</File>
     <File>Assets/Soul_Bonus/bonus_1</File>
@@ -3114,5 +3165,16 @@
     <File>Assets/Soul_Bonus/bonus_9</File>
     <File>Assets/Soul_Bonus/bonus</File>
     <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File>Assets/Icon/TitleScreen/Server</File>
+    <File>Assets/Icon/Screen/ToolsBar</File>
+    <File>Assets/Icon/Screen/Home</File>
+    <File>Assets/Icon/Screen/Characters</File>
+    <File>Assets/Icon/Screen/Box</File>
+    <File>Assets/Icon/Screen/Quest</File>
+    <File>Assets/Icon/Screen/Trials</File>
+    <File>Assets/Icon/Screen/Invoke</File>
+    <File>Assets/Icon/Screen/Chat</File>
+    <File>Assets/Icon/Screen/Guild</File>
   </DestFiles>
 </SourceFileCollection>

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MementoMoriGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07f57ae1e18478c39c9e71964506bb5e6c08d34e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MementoMoriGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MementoMoriGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

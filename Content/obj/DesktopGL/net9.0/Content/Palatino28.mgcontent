@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/Palatino28.spritefont</SourceFile>
+  <SourceTime>2026-05-16T18:16:31.8947326+07:00</SourceTime>
+  <DestFile>C:/Users/Kun/Desktop/MementoMoriProj/MementoMoriGame/Content/bin/DesktopGL/Content/Palatino28.xnb</DestFile>
+  <DestTime>2026-05-16T18:17:05.3834971+07:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2025-10-20T21:25:32+07:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2025-10-20T21:25:32+07:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
